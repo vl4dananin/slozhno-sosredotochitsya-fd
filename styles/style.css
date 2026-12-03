@@ -163,7 +163,7 @@
 
 .card {
   display: grid;
-  gap: var(--page-gap);
+  gap: 10px;
 }
 
 .card__text {
